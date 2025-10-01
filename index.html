@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Habitación</title>
+    <style>
+        h1 {
+            text-align: center;
+            font-family: 'Poppins';
+        }
+        label {
+            font-family: 'Poppins';
+            font-size: 16px;
+        }
+        input {
+            margin: 5px 0;
+            padding: 4px;
+        }
+        table {
+            margin: auto;
+        }
+        legend{
+            font-family: 'Poppins';
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>
+                <h1>Reserva de Habitación</h1>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <form>
+                    <fieldset>
+                        <legend>Datos personales</legend>
+                            <label for="inpNombre" style="margin-left: 100px;">Nombres:</label>
+                            <input type="text" name="inpNombre" id="inpNombre" placeholder="Ingresa tus nombres" style="margin-right: 80px;">
+                            <label for="inpApellido">Apellidos:</label>
+                            <input type="text" name="inpApellido" id="inpApellido" placeholder="Ingresa tus apellidos" style="margin-right: 100px;">
+                    </fieldset>
+                    <fieldset>
+                        <legend>Dirección</legend>
+                            <label for="inpCalle" style="margin-left: 100px;">Calle:</label>
+                            <input type="text" name="inpCalle" id="inpCalle" placeholder="Ingresa la calle y número" style="margin-right: 80px;">
+                            <label for="inpColonia">Colonia:</label>
+                            <input type="text" name="inpColonia" id="inpColonia" placeholder="Ingresa la Colonia">
+                            <p></p>
+                            <label for="inpNum" style="margin-left: 100px;">No:</label>
+                            <input type="number" name="inpNum" id="inpNum" placeholder="Numero de casa" style="margin-right: 80px;">
+                            <label for="inpCP">CP:</label>
+                            <input type="text" name="inpCP" id="inpCP" placeholder="Codigo postal">
+                            <p></p>
+                            <label for="inpEstado" style="margin-left: 100px;">Estado:</label>
+                            <input type="text" name="inpEstado" id="inpEstado" placeholder="Estado donde vives">
+                    </fieldset>
+                    <fieldset>
+                        <legend>Idioma</legend>
+                            <label for="inpIdioma" style="margin-left: 100px;">Selecciona tu idioma:</label>
+                            <select id="inpIdioma" name="inpIdioma">
+                                <option value="es" selected>Español</option>
+                                <option value="en">Inglés</option>
+                                <option value="fr">Francés</option>
+                                <option value="de">Alemán</option>
+                                <option value="it">Italiano</option>
+                                <option value="pt">Portugués</option>
+                                <option value="ja">Japonés</option>
+                            </select>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Reserva de habitación</legend>
+                            <label for="inpFechaE" style="margin-left: 100px;">Elige tu fecha de Entrada:</label>
+                            <input type="date" name="inpFechaE" id="inpFechaE" required>
+                            <p></p>
+                            <label for="inpFechaS" style="margin-left: 100px;">Elige tu fecha de Salida:</label>
+                            <input type="date" name="inpFechaS" id="inpFechaS" required>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo de habitación</legend>
+                            <input type="radio" name="inpHab" id="inpSimple" style="margin-left: 100px;">
+                            <label for="inpSimple" style="margin-left: 10px;">Habitación Simple</label>
+                            <p></p>
+                            <input type="radio" name="inpHab" id="inpDoble" style="margin-left: 100px;">
+                            <label for="inpDoble" style="margin-left: 10px;">Habitación Doble</label>
+                            <p></p>
+                            <input type="radio" name="inpHab" id="inpPremium" style="margin-left: 100px;">
+                            <label for="inpPremium" style="margin-left: 10px;">Habitación Premium</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo de cama</legend>
+                            <input type="radio" name="inpCama" id="inpM" style="margin-left: 100px;">
+                            <label for="inpM" style="margin-left: 10px;">Cama Matrimonial</label>
+                            <p></p>
+                            <input type="radio" name="inpCama" id="inpK" style="margin-left: 100px;">
+                            <label for="inpK" style="margin-left: 10px;">Cama King Size</label>
+                            <p></p>
+                            <input type="radio" name="inpCama" id="inpQ" style="margin-left: 100px;">
+                            <label for="inpQ" style="margin-left: 10px;">Cama Queen Size</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Cantidad de personas</legend>
+                            <label for="inpPersonas" style="margin-left: 100px;">Personas:</label>
+                            <input type="number" name="inpPersonas" id="inpPersonas" placeholder="Cantidad de personas">
+                    </fieldset>
+                    <fieldset>
+                        <legend>RFC</legend>
+                            <label for="inpRFC" style="margin-left: 100px;">RFC:</label>
+                            <input type="text" name="inpRFC" id="inpRFC" placeholder="Ingresa tu RFC">
+                    </fieldset>
+                    <fieldset>
+                        <legend>Contacto</legend>
+                            <label for="inpTelefono" style="margin-left: 100px;">Numero de teléfono:</label>
+                            <input type="text" name="inpTelefono" id="inpTelefono" placeholder="123 456 7890">
+                    </fieldset>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
